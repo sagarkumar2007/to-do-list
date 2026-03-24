@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    background-color: rgb(228, 237, 237);
+}
+
+
+.mainDiv {
+    border: 3px dotted rgb(26, 87, 166);
+    height: auto;
+    width: 30rem;
+    padding: 2rem;
+    margin: 5%;
+    /* position: absolute;
+    top: 10%;
+    left: 40%; */
+    /* transform: translate(-50%, -50%); */
+
+    display: grid;
+    place-self: center;
+}
+
+h1 {
+    display: flex;
+    justify-self: center;
+    animation: anm1 1.5s ease-out;
+}
+
+@keyframes anm1 {
+    100% {
+        position: relative;
+        left: 0%;
+    }
+
+    0% {
+        position: relative;
+        left: 500rem;
+    }
+}
+
+#textInput {
+    padding-left: 15px;
+    margin: 5px;
+}
+
+.addBtn {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px black;
+    opacity: 1;
+    transition-duration: 0.2s;
+
+    &:hover {
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+}
+
+.inputDiv {
+    display: flex;
+    justify-self: center;
+    padding: 1rem;
+    animation: anm2 1.5s ease-out;
+}
+
+@keyframes anm2 {
+    100% {
+        position: relative;
+        right: 0%;
+    }
+
+    0% {
+        position: relative;
+        right: 500rem;
+    }
+}
+
+
+li {
+    /* border: 1px solid rgb(45, 54, 45); */
+    margin-top: 1rem;
+    font-size: larger;
+    display: flex;
+    align-items: center;
+    animation-duration: 1s;
+}
+
+li {
+    animation: anm3 1s ease;
+}
+    @keyframes anm3 {
+    100% {
+        position: relative;
+        top: 0%;
+    }
+    0% {
+        position: relative;
+        top: -50rem;
+    }
+}
+
+
+.delete {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px black;
+    opacity: 1;
+    transition-duration: 0.2s;
+
+    &:hover {
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+}
+
+
+li {
+    display: flex;
+    justify-content: space-between;
+}
